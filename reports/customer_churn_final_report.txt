@@ -1,0 +1,71 @@
+
+CUSTOMER CHURN & RETENTION INTELLIGENCE ANALYSIS
+================================================
+
+1. PROJECT OVERVIEW
+
+Total Customers: 100000
+Total Features: 106
+
+2. CUSTOMER CHURN PERFORMANCE
+
+Churned Customers: 49562
+Retained Customers: 50438
+Churn Rate: 49.56%
+Retention Rate: 50.44%
+
+3. RETENTION OPPORTUNITY
+
+Retention Target: 10%
+Potential Customers Saved: 4956
+Potential Retention Rate: 55.39%
+
+4. REVENUE OPPORTUNITY
+
+Average Monthly Revenue per Customer:
+57.91
+
+Potential Monthly Revenue:
+287032.53
+
+Potential Annual Revenue:
+3444390.39
+
+5. KEY BUSINESS INSIGHTS
+
+               Area                                                      Finding                               Recommendation
+      Overall Churn                                  49.56% of customers churned    Strengthen customer retention initiatives
+             Tenure                          13-24 months group has 51.78% churn Focus retention efforts on this tenure group
+      Equipment Age                    3+ years equipment group has 60.08% churn       Review equipment upgrade opportunities
+          Geography               Northwest/Rocky Mountain area has 56.91% churn     Investigate regional customer experience
+      Monthly Usage                   Churned customers show lower average usage      Explore customer engagement initiatives
+Missing Information Customers with missing profile information show higher churn             Improve customer data collection
+
+6. FINAL BUSINESS RECOMMENDATIONS
+
+Priority          Focus Area                                           Recommendation
+    High       Equipment Age Review upgrade offers for customers with older equipment
+    High     Customer Tenure Develop engagement initiatives for 13-24 month customers
+    High     Geographic Area    Investigate customer experience in high-churn regions
+  Medium      Customer Usage    Explore ways to improve customer engagement and usage
+  Medium Missing Information                 Improve customer profile data collection
+
+7. PROJECT METHODOLOGY
+
+- Data loading and exploration
+- Data cleaning and missing value treatment
+- Exploratory data analysis
+- Descriptive and diagnostic analysis
+- Data visualization
+- Business insights and recommendations
+
+8. IMPORTANT LIMITATIONS
+
+- Findings show associations, not causation.
+- Retention and revenue figures are hypothetical scenarios.
+- Actual business outcomes may differ.
+- No machine learning or predictive modelling was used.
+
+================================================
+END OF PROJECT REPORT
+================================================
